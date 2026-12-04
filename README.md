@@ -10,7 +10,7 @@ Tg电报纸飞机频道群组 - Telegram频道群组导航。收录Telegram上�
 | [快搜](https://t.me/hefeixi/24)                    | TG必备的搜索引擎，极搜JISOU帮你精准找到，想要的群组、频道、音乐 、视频      | 搜索机器人   |
 | [海搜](https://t.me/hefeixi/25)                | TG必备的搜索引擎，极搜JISOU帮你精准找到，想要的群组、频道、音乐 、视频      | 搜索机器人   |
 | [蚂蚁搜索](https://t.me/hefeixi/26) | 🔍 发送关键词来寻找群组、频道或视频。 | 搜索机器人   |
-| [SOSO搜搜](https://t.me/beijingxiuchea) | 🔍 发送关键词来寻找群组、频道或视频SOSO - 更懂你。 | 搜索机器人   |
+| [SOSO搜搜](https://t.me/haijiaosheque) | 🔍 发送关键词来寻找群组、频道或视频SOSO - 更懂你。 | 搜索机器人   |
 | [神马搜索](https://t.me/smss?start=spread_6128203748) | 🔍 发送关键词来寻找群组、频道或视频。 | 搜索机器人   |
 | [Super 🔍](https://t.me/hefeixi/28)                              | TG必备的搜索引擎，帮你精准找到，想要的群组、频道、音乐 、视频      | 搜索机器人   |
 | [SOSO搜搜](https://t.me/beijingxiuchea) | 🔍 发送关键词来寻找群组、频道或视频SOSO - 更懂你。 | 搜索机器人   |
